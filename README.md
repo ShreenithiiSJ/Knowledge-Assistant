@@ -1,4 +1,4 @@
-Knowledge Assistant (RAG)
+RAG
 
 This project is a simple implementation of a Retrieval Augmented Generation (RAG) system for enterprise use cases like document search and knowledge assistants. It allows users to upload PDF documents and ask questions, retrieving relevant content and generating accurate, context-aware responses.
 
